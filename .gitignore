@@ -1,0 +1,50 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Common output directories for compiled binaries
+/bin/
+/dist/
+/build/
+
+# Test binary, built with `go test -c`
+*.test
+
+# Code coverage profiles and other test artifacts
+*.out
+coverage.html
+coverage.txt
+coverage.xml
+*.coverprofile
+profile.cov
+
+# Dependency directories (uncomment if you don't vendor dependencies)
+# vendor/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Editor and IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# stuff i added 
+notes.md
+tweakedBotChatHistory/
+/tweakedBotChatHistory/
